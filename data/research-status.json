@@ -1,8 +1,8 @@
 {
   "status": "automated-partial-run-recorded",
-  "message": "Automated run 2026-12-03. 0 role(s) passed every publication gate (0 fresh). 1200 listing(s) retrieved from 1 automated source(s); 6 new lead(s) queued for adjudication, 0 matched known vacancies. Adjudication is disabled; 15 lead(s) await review in state/leads.jsonl. 1 status transition(s): max-planck-bmai-phd-2026-09-10. 3 missed run date(s) recorded explicitly. Coverage is PARTIAL: only sources with public APIs were executed. No new vacancy passed the gates in the sources searched does not imply market absence.",
-  "updatedAt": "2026-12-03",
-  "reportDate": "2026-12-03",
+  "message": "Automated run 2026-12-04. 0 role(s) passed every publication gate (0 fresh). 1200 listing(s) retrieved from 1 automated source(s); 1 new lead(s) queued for adjudication, 0 matched known vacancies. Adjudication is disabled; 16 lead(s) await review in state/leads.jsonl. No status transitions. Coverage is PARTIAL: only sources with public APIs were executed. No new vacancy passed the gates in the sources searched does not imply market absence.",
+  "updatedAt": "2026-12-04",
+  "reportDate": "2026-12-04",
   "activeJobs": 0,
   "freshJobs": 0,
   "previouslyListed": 0,
@@ -42,8 +42,8 @@
     "grade": "PARTIAL",
     "coverageStatus": "PARTIAL",
     "ledgerVersion": "EUROPE-MEDTECH-v6",
-    "coverageDate": "2026-12-03",
-    "runTimestamp": "2026-12-03T16:59:41.594Z",
+    "coverageDate": "2026-12-04",
+    "runTimestamp": "2026-12-04T22:17:46.438Z",
     "fullCoverageClaim": false,
     "queryRecordsSubmitted": 2,
     "configuredSourceCount": 179,
@@ -56,14 +56,14 @@
       "not_searched": 177
     },
     "coverageStatement": "Automated partial execution. Only sources exposing a public API were queried; every other configured source is explicitly not_searched. No exhaustive search claim is made.",
-    "ledgerPath": "data/daily/2026-12-03.json#sourceCoverage.sourceExecutionLedger"
+    "ledgerPath": "data/daily/2026-12-04.json#sourceCoverage.sourceExecutionLedger"
   },
   "automation": {
     "pipeline": "scripts/daily-run.js",
     "config": "state/automation.json",
     "reviewQueue": "state/leads.jsonl",
-    "reviewQueueSize": 15,
+    "reviewQueueSize": 16,
     "adjudicationEnabled": false,
-    "lastRun": "2026-12-03T16:59:41.594Z"
+    "lastRun": "2026-12-04T22:17:46.438Z"
   }
 }
