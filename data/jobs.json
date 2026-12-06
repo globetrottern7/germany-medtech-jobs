@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05",
+  "lastUpdated": "2026-12-06",
   "jobs": [
     {
       "id": "maico-dsp-engineer-2026-09-09",
@@ -889,7 +889,7 @@
       "openVerified": false,
       "evidence": "Official ETH Zürich vacancy page checked 22 October 2026; PhD role remains listed, accepts MSc Biomedical Engineering, requires fluent English, and highlights sensor integration/control software. On 23 October, current official vacancy status was not revalidated within the required 72-hour window; retained as provisional pending fresh official-source verification.",
       "lastLinkCheck": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "result": "reachable"
       }
     },
@@ -1124,8 +1124,9 @@
       "lastAttempted": "2026-10-22",
       "provisionalReason": "Not revalidated on official employer page within 72 hours; pending recheck.",
       "lastLinkCheck": {
-        "date": "2026-12-05",
-        "result": "reachable"
+        "date": "2026-12-06",
+        "result": "error",
+        "error": "HTTP 429 for https://novanta.wd5.myworkdayjobs.com/en-US/Novanta-Careers/job/Berlin-Germany/Junior-Test-Engineer--m-f-d-_R009292"
       }
     },
     {
