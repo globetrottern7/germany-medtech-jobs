@@ -1,8 +1,8 @@
 {
   "status": "automated-partial-run-recorded",
-  "message": "Automated run 2026-12-31. 0 role(s) passed every publication gate (0 fresh). 1152 listing(s) retrieved from 1 automated source(s); 2 new lead(s) queued for adjudication, 0 matched known vacancies. Adjudication is disabled; 39 lead(s) await review in state/leads.jsonl. No status transitions. Coverage is PARTIAL: only sources with public APIs were executed. No new vacancy passed the gates in the sources searched does not imply market absence.",
-  "updatedAt": "2026-12-31",
-  "reportDate": "2026-12-31",
+  "message": "Automated run 2027-01-01. 0 role(s) passed every publication gate (0 fresh). 1149 listing(s) retrieved from 1 automated source(s); 0 new lead(s) queued for adjudication, 0 matched known vacancies. Adjudication is disabled; 39 lead(s) await review in state/leads.jsonl. No status transitions. Coverage is PARTIAL: only sources with public APIs were executed. No new vacancy passed the gates in the sources searched does not imply market absence.",
+  "updatedAt": "2027-01-01",
+  "reportDate": "2027-01-01",
   "activeJobs": 0,
   "freshJobs": 0,
   "previouslyListed": 0,
@@ -42,8 +42,8 @@
     "grade": "PARTIAL",
     "coverageStatus": "PARTIAL",
     "ledgerVersion": "EUROPE-MEDTECH-v6",
-    "coverageDate": "2026-12-31",
-    "runTimestamp": "2026-12-31T21:11:02.246Z",
+    "coverageDate": "2027-01-01",
+    "runTimestamp": "2027-01-01T21:33:53.867Z",
     "fullCoverageClaim": false,
     "queryRecordsSubmitted": 2,
     "configuredSourceCount": 179,
@@ -56,7 +56,7 @@
       "not_searched": 177
     },
     "coverageStatement": "Automated partial execution. Only sources exposing a public API were queried; every other configured source is explicitly not_searched. No exhaustive search claim is made.",
-    "ledgerPath": "data/daily/2026-12-31.json#sourceCoverage.sourceExecutionLedger"
+    "ledgerPath": "data/daily/2027-01-01.json#sourceCoverage.sourceExecutionLedger"
   },
   "automation": {
     "pipeline": "scripts/daily-run.js",
@@ -64,6 +64,6 @@
     "reviewQueue": "state/leads.jsonl",
     "reviewQueueSize": 39,
     "adjudicationEnabled": false,
-    "lastRun": "2026-12-31T21:11:02.246Z"
+    "lastRun": "2027-01-01T21:33:53.867Z"
   }
 }
